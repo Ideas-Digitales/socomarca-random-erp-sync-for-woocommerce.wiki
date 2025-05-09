@@ -6,3 +6,6 @@ Documentacion Random ERP: https://documenter.getpostman.com/view/467703/Tz5v3bJp
 
 
 
+Detalle de funcionalidad del plugin: [Ver detalles](https://github.com/Socomarca/socomarca-random-erp-sync-for-woocommerce/wiki/Requerimientos-preeliminares)
+
+

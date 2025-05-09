@@ -1,4 +1,4 @@
-Se agrega informacion random para agregar mas tarde
+Se agrega informacion random para ordenar mas tarde
 
 
 API de B2B King: https://woocommerce-b2b-plugin.com/docs/does-b2bking-have-a-rest-api-wp-and-woo-apis/

@@ -1,1 +1,0 @@
-Completar la definición del desarrollo y los requerimientos investigados

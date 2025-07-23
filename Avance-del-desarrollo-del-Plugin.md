@@ -8,9 +8,9 @@
 * [X] Sincroniza categorias de productos
 * [X] Sincroniza Productos
 * * [X] Los productos deben crearse como "productos variables"
+* * [ ] Sincronizar imágenes producto
 * [X] Sincroniza la lista de precios
 * * [X] Asigna los precios a las variaciones, según la lista sincronizada 
-* [ ] Sincronizar imágenes producto
 * [ ] Enviar password genérico por email a entidades sincronizadas
 
 

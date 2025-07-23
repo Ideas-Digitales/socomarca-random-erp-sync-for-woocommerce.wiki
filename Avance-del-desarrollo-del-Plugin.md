@@ -1,0 +1,22 @@
+### Sincronización desde el ERP
+* [X] Configuración de acceso a Random ERP editable
+* [X] Válida la conexión a Random ERP
+* [X] Sincroniza entidades y crea clientes
+* * [ ] Asigna a los clientes a la lista de precio asignada
+* * [ ] Importa la información de facturación
+* * [ ] Importa la información de envío
+* [X] Sincroniza categorias de productos
+* [X] Sincroniza Productos
+* * [X] Los productos deben crearse como "productos variables"
+* [X] Sincroniza la lista de precios
+* * [ ] Asigna los precios a las variaciones, según la lista sincronizada
+* [ ] Sincronizar imágenes producto
+* [ ] Enviar password genérico por email a entidades sincronizadas
+
+
+
+## Subir al ERP
+* [ ] Al crear una orden en WP, debe crearse la factura
+* [ ] Al crear un usuario, debe crearse la entidad en Random ERP
+
+

@@ -12,7 +12,7 @@
 * * [ ] Sincronizar imágenes producto
 * [X] Sincroniza la lista de precios
 * * [X] Crea el grupo de usuarios para asignar lista de precios
-* * [X] Asigna los precios a las variaciones, según la lista sincronizada 
+* * [X] Asigna los precios a las variaciones, según los grupos de usuario y cantidades
 
 
 

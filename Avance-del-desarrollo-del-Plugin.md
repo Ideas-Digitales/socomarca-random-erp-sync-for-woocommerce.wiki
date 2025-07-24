@@ -3,6 +3,7 @@
 * [X] Válida la conexión a Random ERP
 * [X] Sincroniza entidades y crea clientes
 * * [X] Asigna a los clientes a la lista de precio asignada
+* * * [ ] Problema de correos duplicados
 * * [X] Importa la información de facturación
 * * [X] Importa la información de envío
 * * [ ] Enviar password genérico por email a entidades sincronizadas

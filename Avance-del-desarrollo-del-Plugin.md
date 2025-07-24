@@ -2,7 +2,7 @@
 * [X] Configuración de acceso a Random ERP editable
 * [X] Válida la conexión a Random ERP
 * [X] Sincroniza entidades y crea clientes
-* * [ ] Asigna a los clientes a la lista de precio asignada
+* * [X] Asigna a los clientes a la lista de precio asignada
 * * [ ] Importa la información de facturación
 * * [ ] Importa la información de envío
 * * [ ] Enviar password genérico por email a entidades sincronizadas

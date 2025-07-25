@@ -4,6 +4,7 @@
 * [X] Sincroniza entidades y crea clientes
 * * [X] Asigna a los clientes a la lista de precio asignada
 * * * [ ] Problema de correos duplicados
+* * * [ ] ERP Soporta multiples grupos de precios, B2B King no
 * * [X] Importa la información de facturación
 * * [X] Importa la información de envío
 * * [ ] Enviar password genérico por email a entidades sincronizadas

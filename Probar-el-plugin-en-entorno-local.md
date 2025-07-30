@@ -6,7 +6,7 @@
 ### Pasos
 
 1. Descargar Worpdress https://es.wordpress.org/download/ y descomprimirlo 
-2. Copiar el archivo "docker-compose.yml" de este proyecto, dentro de la carpeta de wordpress
+2. Copiar el archivo "[docker-compose-yml](https://github.com/Socomarca/socomarca-random-erp-sync-for-woocommerce/blob/main/docker-compose.yml)" de este proyecto, dentro de la carpeta de wordpress
 3. Clonar el repositorio de este proyecto en la carpeta de wordpress en la carpeta "wp-content/plugins"
 4. Ingresar a la carpeta root de wordpress y ejecutar el comando `docker compose up -d`
 
